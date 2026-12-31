@@ -38,7 +38,7 @@ export default function ContactPage() {
           <span className="inline-block rounded-full bg-[#D4F7C5] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#083801]">
             Contact
           </span>
-          <h1 className="text-3xl font-extrabold text-[#083801] sm:text-4xl">Talk to SCRAPIO</h1>
+          <h1 className="text-3xl font-extrabold text-[#083801] sm:text-4xl">Talk to MeltCrest</h1>
           <p className="max-w-xl text-sm text-[#083801]/80 sm:text-base">
             Questions about onboarding, lot verification, or bulk scrap logistics? Send us a note.
           </p>

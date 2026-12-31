@@ -9,7 +9,7 @@ export default function LoginPlaceholder() {
         </span>
         <h1 className="mt-4 text-2xl font-bold text-[#083801]">Login</h1>
         <p className="mt-2 text-sm text-[#083801]/75">
-          Account login will connect to the SCRAPIO B2B portal.
+          Account login will connect to the MeltCrest B2B portal.
         </p>
         <Link
           href="/"

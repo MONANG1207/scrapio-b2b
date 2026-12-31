@@ -7,13 +7,21 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="space-y-3">
-            <Image
-              src="/assets/logo.png"
-              alt="SCRAPIO"
-              width={128}
-              height={34}
-              className="h-8 w-auto object-contain"
-            />
+            <div className="inline-flex items-center gap-2.5">
+              <Image
+                src="/assets/meltcrest-logo.png"
+                alt="MeltCrest"
+                width={32}
+                height={32}
+                className="h-8 w-8 rounded-lg object-cover"
+              />
+              <span
+                className="text-lg font-extrabold tracking-tight text-[#083801]"
+                style={{ fontFamily: 'var(--font-heading)' }}
+              >
+                MeltCrest
+              </span>
+            </div>
             <p className="text-sm text-[#083801]/75">
               Scrap Smarter. Direct B2B scrap trading for Indian industries and recyclers.
             </p>
@@ -82,7 +90,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-[#B8C4C8]/50 pt-6 text-xs text-[#083801]/70 sm:flex-row sm:items-center">
-          <p>© 2026 SCRAPIO. All rights reserved.</p>
+          <p>© 2026 MeltCrest. All rights reserved.</p>
           <p>B2B Scrap Marketplace · India</p>
         </div>
       </div>

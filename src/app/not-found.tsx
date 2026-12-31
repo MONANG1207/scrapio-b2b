@@ -12,7 +12,7 @@ export default function NotFound() {
       <p className="text-xs font-bold uppercase tracking-wider text-[#C46933]">404 · Page not found</p>
       <h1 className="mt-2 text-3xl font-extrabold text-[#083801]">This page could not be found</h1>
       <p className="mt-2 text-sm text-[#083801]/75">
-        The link may be outdated or moved. Return to the SCRAPIO home page.
+        The link may be outdated or moved. Return to the MeltCrest home page.
       </p>
       <Link
         href="/"

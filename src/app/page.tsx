@@ -93,7 +93,7 @@ export default function HomePage() {
         >
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-[#C46933]">
-              How SCRAPIO Works
+              How MeltCrest Works
             </p>
             <h2 className="mt-1 text-2xl font-bold text-[#083801] sm:text-3xl">
               From factory floor to recycler in 3 steps
@@ -174,7 +174,7 @@ export default function HomePage() {
                 Material Categories
               </p>
               <h2 className="mt-1 text-2xl font-bold text-[#083801] sm:text-3xl">
-                Industrial grades traded on SCRAPIO
+                Industrial grades traded on MeltCrest
               </h2>
             </div>
             <Link

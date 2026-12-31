@@ -4,7 +4,7 @@ import { GsapPageMotion } from '../../components/GsapReveal';
 import { Card } from '../../components/Reveal';
 
 export const metadata: Metadata = {
-  title: 'How it works | SCRAPIO',
+  title: 'How it works | MeltCrest',
   description: 'List, Offer, Compare, Pickup, Weigh, and Pay — a 6-stage timeline for industries and recyclers.',
 };
 
@@ -49,7 +49,7 @@ export default function HowItWorksPage() {
           <span className="inline-block rounded-full bg-[#D4F7C5] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#083801]">
             6-Stage Timeline
           </span>
-          <h1 className="text-3xl font-extrabold text-[#083801] sm:text-4xl">How SCRAPIO works</h1>
+          <h1 className="text-3xl font-extrabold text-[#083801] sm:text-4xl">How MeltCrest works</h1>
           <p className="max-w-2xl text-base text-[#083801]/80">
             Every order moves through six clear stages—giving both the scrap-generating industry and
             the recycler full visibility.

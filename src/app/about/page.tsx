@@ -4,7 +4,7 @@ import { GsapPageMotion } from '../../components/GsapReveal';
 import { Card } from '../../components/Reveal';
 
 export const metadata: Metadata = {
-  title: 'About us | SCRAPIO',
+  title: 'About us | MeltCrest',
   description: 'Our story, mission, vision, and core values for transparent B2B scrap trading in India.',
 };
 
@@ -35,7 +35,7 @@ export default function AboutPage() {
             Making industrial scrap trading direct and clear
           </h1>
           <p className="text-base text-[#083801]/80">
-            SCRAPIO started with a practical observation: factory scrap often passes through
+            MeltCrest started with a practical observation: factory scrap often passes through
             multiple intermediaries before reaching a recycler, leaving sellers unsure of real
             market value and buyers struggling for consistent supply.
           </p>

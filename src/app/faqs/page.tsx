@@ -9,7 +9,7 @@ type FaqGroup = 'Industry' | 'Recycler' | 'Payments';
 const FAQS: { group: FaqGroup; q: string; a: string }[] = [
   {
     group: 'Industry',
-    q: 'How do we list industrial scrap on SCRAPIO?',
+    q: 'How do we list industrial scrap on MeltCrest?',
     a: 'Upload 1–4 photos of the lot, choose the material grade and approximate weight, and pick a pickup window.',
   },
   {

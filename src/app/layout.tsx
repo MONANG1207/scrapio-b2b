@@ -10,12 +10,12 @@ import { Header } from '../components/Header';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'SCRAPIO — Scrap Smarter | B2B Industrial Scrap Platform',
+  title: 'MeltCrest — Scrap Smarter | B2B Industrial Scrap Platform',
   description:
     'B2B platform connecting scrap-generating industries with verified recyclers across India.',
   icons: {
-    icon: '/assets/favicon.svg',
-    apple: '/assets/apple-touch-icon.png',
+    icon: '/assets/meltcrest-logo.png',
+    apple: '/assets/meltcrest-logo.png',
   },
 };
 

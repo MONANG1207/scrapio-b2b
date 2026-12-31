@@ -9,7 +9,7 @@ export default function ListScrapPlaceholder() {
         </span>
         <h1 className="mt-4 text-2xl font-bold text-[#083801]">List Scrap</h1>
         <p className="mt-2 text-sm text-[#083801]/75">
-          Industrial lot listing will open here once connected to the SCRAPIO portal.
+          Industrial lot listing will open here once connected to the MeltCrest portal.
         </p>
         <Link
           href="/"

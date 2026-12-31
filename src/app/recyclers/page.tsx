@@ -5,7 +5,7 @@ import { GsapPageMotion } from '../../components/GsapReveal';
 import { Card } from '../../components/Reveal';
 
 export const metadata: Metadata = {
-  title: 'For Recyclers | SCRAPIO',
+  title: 'For Recyclers | MeltCrest',
   description: 'Source verified industrial scrap lots directly from factories with clear pickup logistics.',
 };
 

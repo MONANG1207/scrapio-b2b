@@ -53,7 +53,7 @@ export default function LegalPage() {
             <>
               <h2 className="text-lg font-bold text-[#083801]">1. Platform scope (Draft)</h2>
               <p>
-                SCRAPIO connects scrap-generating industries with verified recyclers for listing,
+                MeltCrest connects scrap-generating industries with verified recyclers for listing,
                 bidding, logistics coordination, and two-end weighbridge documentation.
               </p>
               <h2 className="text-lg font-bold text-[#083801]">2. Account &amp; compliance (Draft)</h2>

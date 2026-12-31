@@ -21,15 +21,21 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-[#B8C4C8]/60 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-        <Link href="/" aria-label="SCRAPIO Home" className="shrink-0">
+        <Link href="/" aria-label="MeltCrest Home" className="inline-flex shrink-0 items-center gap-2.5">
           <Image
-            src="/assets/logo.png"
-            alt="SCRAPIO"
-            width={132}
+            src="/assets/meltcrest-logo.png"
+            alt="MeltCrest"
+            width={36}
             height={36}
             priority
-            className="h-9 w-auto object-contain"
+            className="h-9 w-9 rounded-lg object-cover"
           />
+          <span
+            className="text-xl font-extrabold tracking-tight text-[#083801]"
+            style={{ fontFamily: 'var(--font-heading)' }}
+          >
+            MeltCrest
+          </span>
         </Link>
 
         <nav className="hidden items-center gap-5 lg:flex" aria-label="Main navigation">

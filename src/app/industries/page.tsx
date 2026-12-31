@@ -5,7 +5,7 @@ import { GsapPageMotion } from '../../components/GsapReveal';
 import { Card } from '../../components/Reveal';
 
 export const metadata: Metadata = {
-  title: 'For Industries | SCRAPIO',
+  title: 'For Industries | MeltCrest',
   description: 'Sell factory scrap directly to verified recyclers with transparent pricing and two-end weighing.',
 };
 
@@ -63,7 +63,7 @@ export default function IndustriesPage() {
 
           <div data-reveal>
             <Card className="h-full">
-              <h2 className="text-xl font-bold text-[#0F6301]">With SCRAPIO</h2>
+              <h2 className="text-xl font-bold text-[#0F6301]">With MeltCrest</h2>
               <ul className="mt-4 space-y-3 text-sm text-[#083801]/80">
                 {BENEFITS.map((b) => (
                   <li key={b} className="flex items-start gap-2.5">
