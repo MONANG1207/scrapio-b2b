@@ -37,7 +37,7 @@ export default function HomePage() {
     <GsapPageMotion>
       {/* 1. Hero */}
       <section
-        className="relative overflow-hidden border-b border-[#B8C4C8]/50 bg-[#F7F9F7]"
+        className="relative overflow-hidden border-b border-[#083801] bg-[#083801]"
         style={{
           backgroundImage: 'url(/assets/scrapio-bg.svg)',
           backgroundSize: 'cover',
@@ -54,25 +54,25 @@ export default function HomePage() {
             </span>
             <h1
               data-hero
-              className="text-4xl font-extrabold tracking-tight text-[#083801] sm:text-5xl lg:text-6xl"
+              className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
             >
               Scrap Smarter
             </h1>
-            <p data-hero className="max-w-xl text-base text-[#083801]/80 sm:text-lg">
+            <p data-hero className="max-w-xl text-base text-[#D4F7C5] sm:text-lg">
               Direct B2B trading between scrap-generating industries and verified recyclers—with
               transparent offers, scheduled pickups, and two-end weighing.
             </p>
             <div data-hero className="flex flex-wrap gap-3 pt-1">
               <Link
                 href="/list-scrap"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#0F6301] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#083801]"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#D4F7C5] px-6 py-3.5 text-sm font-bold text-[#083801] transition-colors hover:bg-white"
               >
                 <span>I have scrap</span>
                 <ArrowRight size={16} />
               </Link>
               <Link
                 href="/recyclers"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#083801] bg-white px-6 py-3.5 text-sm font-semibold text-[#083801] transition-colors hover:bg-[#D4F7C5]/50"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/50 bg-transparent px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10"
               >
                 <span>I buy scrap</span>
               </Link>

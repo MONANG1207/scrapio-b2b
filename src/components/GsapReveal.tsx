@@ -29,22 +29,25 @@ export function GsapPageMotion({ children }: { children: ReactNode }) {
 
         const revealCards = gsap.utils.toArray<HTMLElement>('[data-reveal]');
         if (revealCards.length > 0) {
-          gsap.set(revealCards, { y: 20, opacity: 0 });
           ScrollTrigger.batch(revealCards, {
             interval: 0.08,
             batchMax: 4,
-            start: 'top 88%',
+            start: 'top 92%',
             once: true,
             onEnter: (batch) => {
-              gsap.to(batch, {
-                y: 0,
-                opacity: 1,
-                duration: 0.55,
-                stagger: 0.08,
-                ease: 'power2.out',
-                overwrite: true,
-                clearProps: 'transform,opacity',
-              });
+              gsap.fromTo(
+                batch,
+                { y: 16, opacity: 0.25 },
+                {
+                  y: 0,
+                  opacity: 1,
+                  duration: 0.45,
+                  stagger: 0.06,
+                  ease: 'power2.out',
+                  overwrite: true,
+                  clearProps: 'transform,opacity',
+                },
+              );
             },
           });
         }
