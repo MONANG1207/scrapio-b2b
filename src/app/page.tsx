@@ -1,7 +1,8 @@
 import { ArrowRight, CheckCircle2, Factory, Recycle, Scale } from 'lucide-react';
-import Image from 'next/image';
 import Link from 'next/link';
-import { Card, Reveal } from '../components/Reveal';
+import { GsapPageMotion } from '../components/GsapReveal';
+import { Hero3D } from '../components/Hero3D';
+import { Card } from '../components/Reveal';
 
 const STEPS = [
   {
@@ -33,7 +34,7 @@ const MATERIALS = [
 
 export default function HomePage() {
   return (
-    <div>
+    <GsapPageMotion>
       {/* 1. Hero */}
       <section
         className="relative overflow-hidden border-b border-[#B8C4C8]/50 bg-[#F7F9F7]"
@@ -43,19 +44,25 @@ export default function HomePage() {
           backgroundPosition: 'center',
         }}
       >
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8 lg:py-20">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:py-20">
           <div className="space-y-6">
-            <span className="inline-flex items-center rounded-full bg-[#D4F7C5] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#083801]">
+            <span
+              data-hero
+              className="inline-flex items-center rounded-full bg-[#D4F7C5] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#083801]"
+            >
               B2B Industrial Scrap Platform · India
             </span>
-            <h1 className="text-4xl font-extrabold tracking-tight text-[#083801] sm:text-5xl lg:text-6xl">
+            <h1
+              data-hero
+              className="text-4xl font-extrabold tracking-tight text-[#083801] sm:text-5xl lg:text-6xl"
+            >
               Scrap Smarter
             </h1>
-            <p className="max-w-xl text-base text-[#083801]/80 sm:text-lg">
+            <p data-hero className="max-w-xl text-base text-[#083801]/80 sm:text-lg">
               Direct B2B trading between scrap-generating industries and verified recyclers—with
               transparent offers, scheduled pickups, and two-end weighing.
             </p>
-            <div className="flex flex-wrap gap-3 pt-1">
+            <div data-hero className="flex flex-wrap gap-3 pt-1">
               <Link
                 href="/list-scrap"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#0F6301] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#083801]"
@@ -72,136 +79,133 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="overflow-hidden rounded-2xl border border-[#B8C4C8] bg-white p-2">
-            <Image
-              src="/assets/hero-poster.jpg"
-              alt="Industrial scrap sorting and B2B logistics"
-              width={640}
-              height={420}
-              priority
-              className="aspect-[16/10] w-full rounded-xl object-cover"
-            />
+          <div data-hero className="rounded-2xl border border-[#B8C4C8] bg-white p-2">
+            <Hero3D />
           </div>
         </div>
       </section>
 
       {/* 2. Animated Industry -> Recycler Flow & 3-Step Process */}
-      <Reveal>
-        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#C46933]">
-                How SCRAPIO Works
-              </p>
-              <h2 className="mt-1 text-2xl font-bold text-[#083801] sm:text-3xl">
-                From factory floor to recycler in 3 steps
-              </h2>
-            </div>
-            <Link
-              href="/how-it-works"
-              className="text-sm font-semibold text-[#0F6301] underline underline-offset-4 hover:text-[#083801]"
-            >
-              See full 6-stage timeline →
-            </Link>
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div
+          data-reveal
+          className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between"
+        >
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#C46933]">
+              How SCRAPIO Works
+            </p>
+            <h2 className="mt-1 text-2xl font-bold text-[#083801] sm:text-3xl">
+              From factory floor to recycler in 3 steps
+            </h2>
           </div>
+          <Link
+            href="/how-it-works"
+            className="text-sm font-semibold text-[#0F6301] underline underline-offset-4 hover:text-[#083801]"
+          >
+            See full 6-stage timeline →
+          </Link>
+        </div>
 
-          {/* Animated arrow flow from Industry to Recycler */}
-          <div className="mt-8 rounded-2xl border border-[#B8C4C8]/70 bg-white p-6">
-            <div className="grid items-center gap-4 md:grid-cols-[1fr_auto_1fr]">
-              <div className="flex items-center gap-3 rounded-xl bg-[#F7F9F7] p-4">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#D4F7C5] text-[#083801]">
-                  <Factory size={22} />
-                </span>
-                <div>
-                  <p className="text-xs font-semibold uppercase text-[#C46933]">Source</p>
-                  <p className="font-bold text-[#083801]">Scrap-Generating Industry</p>
-                </div>
-              </div>
-
-              <div className="flex items-center justify-center px-2" aria-hidden="true">
-                <svg width="140" height="28" viewBox="0 0 140 28" className="hidden md:block">
-                  <line
-                    x1="6"
-                    y1="14"
-                    x2="122"
-                    y2="14"
-                    stroke="#0F6301"
-                    strokeWidth="2.5"
-                    className="flow-dash"
-                  />
-                  <polygon points="122,8 134,14 122,20" fill="#0F6301" />
-                </svg>
-                <ArrowRight className="text-[#0F6301] md:hidden" size={22} />
-              </div>
-
-              <div className="flex items-center gap-3 rounded-xl bg-[#F7F9F7] p-4">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#D4F7C5] text-[#083801]">
-                  <Recycle size={22} />
-                </span>
-                <div>
-                  <p className="text-xs font-semibold uppercase text-[#0F6301]">Destination</p>
-                  <p className="font-bold text-[#083801]">Verified Recycler</p>
-                </div>
+        <div data-reveal className="mt-8 rounded-2xl border border-[#B8C4C8]/70 bg-white p-6">
+          <div className="grid items-center gap-4 md:grid-cols-[1fr_auto_1fr]">
+            <div className="flex items-center gap-3 rounded-xl bg-[#F7F9F7] p-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#D4F7C5] text-[#083801]">
+                <Factory size={22} />
+              </span>
+              <div>
+                <p className="text-xs font-semibold uppercase text-[#C46933]">Source</p>
+                <p className="font-bold text-[#083801]">Scrap-Generating Industry</p>
               </div>
             </div>
-          </div>
 
-          <div className="mt-8 grid gap-6 md:grid-cols-3">
-            {STEPS.map((s) => (
-              <Card key={s.num}>
+            <div className="flex items-center justify-center px-2" aria-hidden="true">
+              <svg width="140" height="28" viewBox="0 0 140 28" className="hidden md:block">
+                <line
+                  x1="6"
+                  y1="14"
+                  x2="122"
+                  y2="14"
+                  stroke="#0F6301"
+                  strokeWidth="2.5"
+                  className="flow-dash"
+                />
+                <polygon points="122,8 134,14 122,20" fill="#0F6301" />
+              </svg>
+              <ArrowRight className="text-[#0F6301] md:hidden" size={22} />
+            </div>
+
+            <div className="flex items-center gap-3 rounded-xl bg-[#F7F9F7] p-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#D4F7C5] text-[#083801]">
+                <Recycle size={22} />
+              </span>
+              <div>
+                <p className="text-xs font-semibold uppercase text-[#0F6301]">Destination</p>
+                <p className="font-bold text-[#083801]">Verified Recycler</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {STEPS.map((s) => (
+            <div key={s.num} data-reveal>
+              <Card className="h-full">
                 <span className="inline-block rounded-md bg-[#D4F7C5] px-2.5 py-1 text-xs font-bold text-[#083801]">
                   Step {s.num}
                 </span>
                 <h3 className="mt-4 text-lg font-bold text-[#083801]">{s.title}</h3>
                 <p className="mt-2 text-sm text-[#083801]/75">{s.desc}</p>
               </Card>
-            ))}
-          </div>
-        </section>
-      </Reveal>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* 3. Material Categories */}
-      <Reveal>
-        <section className="border-y border-[#B8C4C8]/50 bg-white py-16">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#C46933]">
-                  Material Categories
-                </p>
-                <h2 className="mt-1 text-2xl font-bold text-[#083801] sm:text-3xl">
-                  Industrial grades traded on SCRAPIO
-                </h2>
-              </div>
-              <Link
-                href="/materials"
-                className="text-sm font-semibold text-[#0F6301] underline underline-offset-4"
-              >
-                Explore all materials →
-              </Link>
+      <section className="border-y border-[#B8C4C8]/50 bg-white py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div
+            data-reveal
+            className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between"
+          >
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#C46933]">
+                Material Categories
+              </p>
+              <h2 className="mt-1 text-2xl font-bold text-[#083801] sm:text-3xl">
+                Industrial grades traded on SCRAPIO
+              </h2>
             </div>
-
-            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {MATERIALS.map((m) => (
-                <Link
-                  key={m.name}
-                  href="/materials"
-                  className="rounded-2xl border border-[#B8C4C8]/70 bg-[#F7F9F7] p-5 transition-all hover:-translate-y-0.5 hover:border-[#0F6301]"
-                >
-                  <h3 className="font-bold text-[#083801]">{m.name}</h3>
-                  <p className="mt-1 text-sm text-[#083801]/75">{m.note}</p>
-                </Link>
-              ))}
-            </div>
+            <Link
+              href="/materials"
+              className="text-sm font-semibold text-[#0F6301] underline underline-offset-4"
+            >
+              Explore all materials →
+            </Link>
           </div>
-        </section>
-      </Reveal>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {MATERIALS.map((m) => (
+              <Link
+                key={m.name}
+                href="/materials"
+                data-reveal
+                className="rounded-2xl border border-[#B8C4C8]/70 bg-[#F7F9F7] p-5 transition-all hover:-translate-y-0.5 hover:border-[#0F6301]"
+              >
+                <h3 className="font-bold text-[#083801]">{m.name}</h3>
+                <p className="mt-1 text-sm text-[#083801]/75">{m.note}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* 4. Benefits for Both Users */}
-      <Reveal>
-        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="grid gap-8 md:grid-cols-2">
-            <Card className="p-8">
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div className="grid gap-8 md:grid-cols-2">
+          <div data-reveal>
+            <Card className="h-full p-8">
               <span className="inline-block rounded-md bg-[#D4F7C5] px-3 py-1 text-xs font-bold text-[#083801]">
                 For Industries
               </span>
@@ -230,8 +234,10 @@ export default function HomePage() {
                 <ArrowRight size={15} />
               </Link>
             </Card>
+          </div>
 
-            <Card className="p-8">
+          <div data-reveal>
+            <Card className="h-full p-8">
               <span className="inline-block rounded-md bg-[#C46933]/15 px-3 py-1 text-xs font-bold text-[#C46933]">
                 For Recyclers
               </span>
@@ -261,84 +267,83 @@ export default function HomePage() {
               </Link>
             </Card>
           </div>
-        </section>
-      </Reveal>
+        </div>
+      </section>
 
       {/* 5. App Preview */}
-      <Reveal>
-        <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
-          <div className="rounded-3xl border border-[#B8C4C8] bg-white p-6 sm:p-10">
-            <div className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr]">
-              <div className="space-y-4">
-                <span className="inline-block rounded-md bg-[#D4F7C5] px-3 py-1 text-xs font-bold text-[#083801]">
-                  Platform Preview (Sample)
-                </span>
-                <h2 className="text-2xl font-bold text-[#083801] sm:text-3xl">
-                  One clear workspace for lots, bids, and weighbridge slips
-                </h2>
-                <p className="text-sm text-[#083801]/75 sm:text-base">
-                  Track every order from listing to final weight confirmation with clear status
-                  updates for both plants and yards.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-[#B8C4C8]/80 bg-[#F7F9F7] p-5">
-                <div className="flex items-center justify-between border-b border-[#B8C4C8]/60 pb-3">
-                  <div>
-                    <p className="text-xs font-semibold uppercase text-[#083801]/60">
-                      Sample Lot #LOT-204
-                    </p>
-                    <p className="font-bold text-[#083801]">Mild Steel Cut Pieces · 4,200 kg</p>
-                  </div>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-[#D4F7C5] px-3 py-1 text-xs font-semibold text-[#083801]">
-                    <Scale size={13} />
-                    <span>3 Offers</span>
-                  </span>
-                </div>
-
-                <div className="mt-4 space-y-2.5 text-sm">
-                  <div className="flex items-center justify-between rounded-xl border border-[#0F6301] bg-white p-3">
-                    <span className="font-semibold text-[#083801]">[Recycler A · City]</span>
-                    <span className="font-bold tabular-nums text-[#0F6301]">₹31.20 / kg</span>
-                  </div>
-                  <div className="flex items-center justify-between rounded-xl border border-[#B8C4C8]/70 bg-white p-3">
-                    <span className="font-medium text-[#083801]/80">[Recycler B · City]</span>
-                    <span className="font-semibold tabular-nums text-[#083801]">₹30.50 / kg</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </Reveal>
-
-      {/* 6. Final CTA */}
-      <Reveal>
-        <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-3xl bg-[#083801] p-8 text-white sm:flex-row sm:items-center sm:p-12">
-            <div className="space-y-2">
-              <h2 className="text-2xl font-bold sm:text-3xl">Ready to Scrap Smarter?</h2>
-              <p className="text-sm text-[#D4F7C5] sm:text-base">
-                List your first industrial lot or get in touch with our onboarding team.
+      <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+        <div data-reveal className="rounded-3xl border border-[#B8C4C8] bg-white p-6 sm:p-10">
+          <div className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+            <div className="space-y-4">
+              <span className="inline-block rounded-md bg-[#D4F7C5] px-3 py-1 text-xs font-bold text-[#083801]">
+                Platform Preview (Sample)
+              </span>
+              <h2 className="text-2xl font-bold text-[#083801] sm:text-3xl">
+                One clear workspace for lots, bids, and weighbridge slips
+              </h2>
+              <p className="text-sm text-[#083801]/75 sm:text-base">
+                Track every order from listing to final weight confirmation with clear status
+                updates for both plants and yards.
               </p>
             </div>
-            <div className="flex flex-wrap gap-3">
-              <Link
-                href="/list-scrap"
-                className="rounded-xl bg-[#D4F7C5] px-6 py-3 text-sm font-bold text-[#083801] transition-colors hover:bg-white"
-              >
-                List scrap
-              </Link>
-              <Link
-                href="/contact"
-                className="rounded-xl border border-white/40 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
-              >
-                Contact us
-              </Link>
+
+            <div className="rounded-2xl border border-[#B8C4C8]/80 bg-[#F7F9F7] p-5">
+              <div className="flex items-center justify-between border-b border-[#B8C4C8]/60 pb-3">
+                <div>
+                  <p className="text-xs font-semibold uppercase text-[#083801]/60">
+                    Sample Lot #LOT-204
+                  </p>
+                  <p className="font-bold text-[#083801]">Mild Steel Cut Pieces · 4,200 kg</p>
+                </div>
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#D4F7C5] px-3 py-1 text-xs font-semibold text-[#083801]">
+                  <Scale size={13} />
+                  <span>3 Offers</span>
+                </span>
+              </div>
+
+              <div className="mt-4 space-y-2.5 text-sm">
+                <div className="flex items-center justify-between rounded-xl border border-[#0F6301] bg-white p-3">
+                  <span className="font-semibold text-[#083801]">[Recycler A · City]</span>
+                  <span className="font-bold tabular-nums text-[#0F6301]">₹31.20 / kg</span>
+                </div>
+                <div className="flex items-center justify-between rounded-xl border border-[#B8C4C8]/70 bg-white p-3">
+                  <span className="font-medium text-[#083801]/80">[Recycler B · City]</span>
+                  <span className="font-semibold tabular-nums text-[#083801]">₹30.50 / kg</span>
+                </div>
+              </div>
             </div>
           </div>
-        </section>
-      </Reveal>
-    </div>
+        </div>
+      </section>
+
+      {/* 6. Final CTA */}
+      <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+        <div
+          data-reveal
+          className="flex flex-col items-start justify-between gap-6 rounded-3xl bg-[#083801] p-8 text-white sm:flex-row sm:items-center sm:p-12"
+        >
+          <div className="space-y-2">
+            <h2 className="text-2xl font-bold sm:text-3xl">Ready to Scrap Smarter?</h2>
+            <p className="text-sm text-[#D4F7C5] sm:text-base">
+              List your first industrial lot or get in touch with our onboarding team.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/list-scrap"
+              className="rounded-xl bg-[#D4F7C5] px-6 py-3 text-sm font-bold text-[#083801] transition-colors hover:bg-white"
+            >
+              List scrap
+            </Link>
+            <Link
+              href="/contact"
+              className="rounded-xl border border-white/40 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+            >
+              Contact us
+            </Link>
+          </div>
+        </div>
+      </section>
+    </GsapPageMotion>
   );
 }
